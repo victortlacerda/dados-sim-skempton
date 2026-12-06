@@ -48,7 +48,7 @@ Série "Parâmetros de Skempton" no ensaio triaxial CU, com duas frentes que hoj
 | `03-plaxis-soiltest/` | campanha do A por modelo no SoilTest e análise (Artigo 1) |
 | `RESULTADOS-SOILTEST.md` | resultados das duas campanhas no SoilTest |
 | `figuras/` | figuras numeradas dos dois artigos (A = Artigo 1, B = Artigo 2) |
-| `referencias/, docs/` | referências ABNT; manual anterior e regras COBRAMSEG |
+| `referencias/, docs/` | referências ABNT; manual técnico anterior |
 
 ## Relação com outros repositórios
 
@@ -59,11 +59,9 @@ Série "Parâmetros de Skempton" no ensaio triaxial CU, com duas frentes que hoj
 
 ---
 
-# Rascunho do artigo 1 (A ≠ 1/3) — formato COBRAMSEG 2026
+# Rascunho do artigo 1 (A ≠ 1/3)
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Propriedades e comportamento de solos / modelagem numérica
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** A ≠ 1/3: o parâmetro A de Skempton e a resistência não drenada de argilas em cinco modelos constitutivos
 
@@ -73,7 +71,7 @@ Série "Parâmetros de Skempton" no ensaio triaxial CU, com duas frentes que hoj
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] Em análises não drenadas em tensões efetivas, o Mohr-Coulomb gera A = 1/3 até a ruptura e, por isso,
 superestima a resistência de argilas normalmente adensadas. Este trabalho compara o Mohr-Coulomb com o Hardening
@@ -135,7 +133,7 @@ independente do OCR), e só o Cam-Clay Modificado reproduz a tendência de Henke
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
@@ -147,11 +145,9 @@ independente do OCR), e só o Cam-Clay Modificado reproduz a tendência de Henke
 | 5 Conclusões | 0,4 | — |
 | Referências | 0,9 | — |
 
-# Rascunho do artigo 2 (efeito do B < 1) — formato COBRAMSEG 2026
+# Rascunho do artigo 2 (efeito do B < 1)
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Ensaios de laboratório / propriedades e comportamento de solos
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Efeito do parâmetro B de Skempton menor que 1 na poropressão e na resistência não drenada de ensaios triaxiais CU
 
@@ -161,7 +157,7 @@ independente do OCR), e só o Cam-Clay Modificado reproduz a tendência de Henke
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] A verificação do parâmetro B antes do adensamento é obrigatória em ensaios triaxiais CU, mas o efeito
 de um B entre 0,90 e 1,00 sobre os resultados raramente é quantificado. Com a formulação não drenada do PLAXIS,
@@ -222,7 +218,7 @@ pré-adensada em até 44 %. A correção A = Δu/(B·Δq) recupera o A no trecho
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|

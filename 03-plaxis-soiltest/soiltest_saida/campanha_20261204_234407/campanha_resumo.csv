@@ -1,0 +1,45 @@
+﻿linha;material;modelo;drenagem;ensaio;configuracao;curva;grandeza;simulado;teorico;extra;obs
+1;Skempton_MC;Mohr-Coulomb;UA;Triaxial;CU | 50/100/200 kPa;CU_50kPa;q máx (kPa);49,6203;;;CIU NA (normalizacao e comparacao com o Python)
+1;Skempton_MC;Mohr-Coulomb;UA;Triaxial;CU | 50/100/200 kPa;CU_100kPa;q máx (kPa);99,0286;;;CIU NA (normalizacao e comparacao com o Python)
+1;Skempton_MC;Mohr-Coulomb;UA;Triaxial;CU | 50/100/200 kPa;CU_200kPa;q máx (kPa);197,8453;;;CIU NA (normalizacao e comparacao com o Python)
+2;Skempton_MC;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa | K0 0,5774;CU_100kPa;q máx (kPa);122,8141;;;CK0U NA
+3;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 50/100/200 kPa;CU_50kPa;q máx (kPa);36,0124;;;CIU NA (normalizacao e comparacao com o Python)
+3;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 50/100/200 kPa;CU_100kPa;q máx (kPa);71,9086;;;CIU NA (normalizacao e comparacao com o Python)
+3;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 50/100/200 kPa;CU_200kPa;q máx (kPa);143,7008;;;CIU NA (normalizacao e comparacao com o Python)
+4;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | K0 0,5774;CU_100kPa;q máx (kPa);102,8856;;;CK0U NA
+5;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);99,0286;;;CIU OCR 2
+6;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | K0 0,7739 | OCR 2;CU_100kPa;q máx (kPa);108,5232;;;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+7;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);99,0286;;;CIU OCR 4
+8;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | K0 1,0373 | OCR 4;CU_100kPa;q máx (kPa);97,8600;;;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+9;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);99,0286;;;CIU OCR 8
+10;Skempton_HS;Hardening Soil;UA;Triaxial;CU | 100 kPa | K0 1,3903 | OCR 8;CU_100kPa;q máx (kPa);89,9079;;;CK0U OCR 8 (K0 de Mayne e Kulhawy)
+11;Skempton_HSsmall;HS small;UA;Triaxial;CU | 50/100/200 kPa;CU_50kPa;q máx (kPa);34,9831;;;CIU NA (normalizacao e comparacao com o Python)
+11;Skempton_HSsmall;HS small;UA;Triaxial;CU | 50/100/200 kPa;CU_100kPa;q máx (kPa);69,8538;;;CIU NA (normalizacao e comparacao com o Python)
+11;Skempton_HSsmall;HS small;UA;Triaxial;CU | 50/100/200 kPa;CU_200kPa;q máx (kPa);139,5950;;;CIU NA (normalizacao e comparacao com o Python)
+12;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | K0 0,5774;CU_100kPa;q máx (kPa);100,7231;;;CK0U NA
+13;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);87,7040;;;CIU OCR 2
+14;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | K0 0,7739 | OCR 2;CU_100kPa;q máx (kPa);96,5514;;;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+15;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);87,7040;;;CIU OCR 4
+16;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | K0 1,0373 | OCR 4;CU_100kPa;q máx (kPa);86,6726;;;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+17;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);87,7040;;;CIU OCR 8
+18;Skempton_HSsmall;HS small;UA;Triaxial;CU | 100 kPa | K0 1,3903 | OCR 8;CU_100kPa;q máx (kPa);80,0668;;;CK0U OCR 8 (K0 de Mayne e Kulhawy)
+19;Skempton_SS;Soft Soil;UA;Triaxial;CU | 50/100/200 kPa;CU_50kPa;q máx (kPa);36,1403;;;CIU NA (normalizacao e comparacao com o Python)
+19;Skempton_SS;Soft Soil;UA;Triaxial;CU | 50/100/200 kPa;CU_100kPa;q máx (kPa);72,1331;;;CIU NA (normalizacao e comparacao com o Python)
+19;Skempton_SS;Soft Soil;UA;Triaxial;CU | 50/100/200 kPa;CU_200kPa;q máx (kPa);144,1186;;;CIU NA (normalizacao e comparacao com o Python)
+20;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | K0 0,5774;CU_100kPa;q máx (kPa);102,2523;;;CK0U NA
+21;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);99,0286;;;CIU OCR 2
+22;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | K0 0,7739 | OCR 2;CU_100kPa;q máx (kPa);108,5232;;;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+23;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);99,0286;;;CIU OCR 4
+24;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | K0 1,0373 | OCR 4;CU_100kPa;q máx (kPa);97,8601;;;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+25;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);99,0286;;;CIU OCR 8
+26;Skempton_SS;Soft Soil;UA;Triaxial;CU | 100 kPa | K0 1,3903 | OCR 8;CU_100kPa;q máx (kPa);89,9053;;;CK0U OCR 8 (K0 de Mayne e Kulhawy)
+27;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 50/100/200 kPa;CU_50kPa;q máx (kPa);28,2938;28,2522;;CIU NA (normalizacao e comparacao com o Python)
+27;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 50/100/200 kPa;CU_100kPa;q máx (kPa);56,5875;56,5045;;CIU NA (normalizacao e comparacao com o Python)
+27;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 50/100/200 kPa;CU_200kPa;q máx (kPa);113,1751;113,0089;;CIU NA (normalizacao e comparacao com o Python)
+28;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | K0 0,5774;CU_100kPa;q máx (kPa);89,8596;;;CK0U NA
+29;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);91,5573;;;CIU OCR 2
+30;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | K0 0,7739 | OCR 2;CU_100kPa;q máx (kPa);115,7181;;;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+31;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);163,3493;;;CIU OCR 4
+32;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | K0 1,0373 | OCR 4;CU_100kPa;q máx (kPa);158,2661;;;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+33;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);283,7688;;;CIU OCR 8
+34;Skempton_MCC;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | K0 1,3903 | OCR 8;CU_100kPa;q máx (kPa);213,9988;;;CK0U OCR 8 (K0 de Mayne e Kulhawy)

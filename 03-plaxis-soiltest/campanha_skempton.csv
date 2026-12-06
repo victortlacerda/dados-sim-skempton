@@ -1,0 +1,35 @@
+material;ensaio;comportamento;pressoes_kPa;deformacao_max_pct;passos;consolidacao;K0;preadensamento;valor_pre;obs
+Skempton_MC;triaxial;U;50/100/200;20;200;iso;;nenhum;;CIU NA (normalizacao e comparacao com o Python)
+Skempton_MC;triaxial;U;100;20;200;K0;0,5774;nenhum;;CK0U NA
+Skempton_HS;triaxial;U;50/100/200;20;200;iso;;nenhum;;CIU NA (normalizacao e comparacao com o Python)
+Skempton_HS;triaxial;U;100;20;200;K0;0,5774;nenhum;;CK0U NA
+Skempton_HS;triaxial;U;100;20;200;iso;;OCR;2;CIU OCR 2
+Skempton_HS;triaxial;U;100;20;200;K0;0,7739;OCR;2;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+Skempton_HS;triaxial;U;100;20;200;iso;;OCR;4;CIU OCR 4
+Skempton_HS;triaxial;U;100;20;200;K0;1,0373;OCR;4;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+Skempton_HS;triaxial;U;100;20;200;iso;;OCR;8;CIU OCR 8
+Skempton_HS;triaxial;U;100;20;200;K0;1,3903;OCR;8;CK0U OCR 8 (K0 de Mayne e Kulhawy)
+Skempton_HSsmall;triaxial;U;50/100/200;20;200;iso;;nenhum;;CIU NA (normalizacao e comparacao com o Python)
+Skempton_HSsmall;triaxial;U;100;20;200;K0;0,5774;nenhum;;CK0U NA
+Skempton_HSsmall;triaxial;U;100;20;200;iso;;OCR;2;CIU OCR 2
+Skempton_HSsmall;triaxial;U;100;20;200;K0;0,7739;OCR;2;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+Skempton_HSsmall;triaxial;U;100;20;200;iso;;OCR;4;CIU OCR 4
+Skempton_HSsmall;triaxial;U;100;20;200;K0;1,0373;OCR;4;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+Skempton_HSsmall;triaxial;U;100;20;200;iso;;OCR;8;CIU OCR 8
+Skempton_HSsmall;triaxial;U;100;20;200;K0;1,3903;OCR;8;CK0U OCR 8 (K0 de Mayne e Kulhawy)
+Skempton_SS;triaxial;U;50/100/200;20;200;iso;;nenhum;;CIU NA (normalizacao e comparacao com o Python)
+Skempton_SS;triaxial;U;100;20;200;K0;0,5774;nenhum;;CK0U NA
+Skempton_SS;triaxial;U;100;20;200;iso;;OCR;2;CIU OCR 2
+Skempton_SS;triaxial;U;100;20;200;K0;0,7739;OCR;2;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+Skempton_SS;triaxial;U;100;20;200;iso;;OCR;4;CIU OCR 4
+Skempton_SS;triaxial;U;100;20;200;K0;1,0373;OCR;4;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+Skempton_SS;triaxial;U;100;20;200;iso;;OCR;8;CIU OCR 8
+Skempton_SS;triaxial;U;100;20;200;K0;1,3903;OCR;8;CK0U OCR 8 (K0 de Mayne e Kulhawy)
+Skempton_MCC;triaxial;U;50/100/200;20;200;iso;;nenhum;;CIU NA (normalizacao e comparacao com o Python)
+Skempton_MCC;triaxial;U;100;20;200;K0;0,5774;nenhum;;CK0U NA
+Skempton_MCC;triaxial;U;100;20;200;iso;;OCR;2;CIU OCR 2
+Skempton_MCC;triaxial;U;100;20;200;K0;0,7739;OCR;2;CK0U OCR 2 (K0 de Mayne e Kulhawy)
+Skempton_MCC;triaxial;U;100;20;200;iso;;OCR;4;CIU OCR 4
+Skempton_MCC;triaxial;U;100;20;200;K0;1,0373;OCR;4;CK0U OCR 4 (K0 de Mayne e Kulhawy)
+Skempton_MCC;triaxial;U;100;20;200;iso;;OCR;8;CIU OCR 8
+Skempton_MCC;triaxial;U;100;20;200;K0;1,3903;OCR;8;CK0U OCR 8 (K0 de Mayne e Kulhawy)

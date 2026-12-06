@@ -1,0 +1,6 @@
+nome;modelo;drenagem;conferir;gammaUnsat;gammaSat;ERef;nu;cRef;phi;psi;E50ref;Eoedref;Eurref;m;nuur;pref;cref;G0ref;gamma07;K0nc;Rf;lambdaModified;kappaModified;lambda;kappa;M;eInit;PhiInter
+Skempton_MC;MC;UA;n;15;15;2000;0,2;0,1;25;0;;;;;;;;;;;;;;;;;;
+Skempton_HS;HS;UA;n;15;15;;;;25;0;2000;1000;9000;1;0,2;100;0,1;;;0,5774;0,9;;;;;;;
+Skempton_HSsmall;HSsmall;UA;n;15;15;;;;25;0;2000;1000;9000;1;0,2;100;0,1;12000;0,0002;0,5774;0,9;;;;;;;
+Skempton_SS;SS;UA;n;15;15;;;0,1;25;0;;;;;0,2;;;;;0,5774;;0,1;0,02;;;;;
+Skempton_MCC;MCC;UA;n;15;15;;;;;;;;;;0,2;;;;;;;;;0,22;0,044;0,9838;1,2;25

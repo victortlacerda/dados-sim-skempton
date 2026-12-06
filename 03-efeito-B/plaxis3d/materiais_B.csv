@@ -1,0 +1,27 @@
+nome;modelo;drenagem;conferir;gammaUnsat;gammaSat;ERef;nu;cRef;phi;psi;lambda;kappa;M;nuur;eInit;PhiInter;UndrainedNuDefinitionMethod;SkemptonB
+MC_B090;MC;UA;n;17;18;10000;0,25;0,1;25,3769;0;;;;;;;Skempton B based;0,9
+MC_B095;MC;UA;n;17;18;10000;0,25;0,1;25,3769;0;;;;;;;Skempton B based;0,95
+MC_B098;MC;UA;n;17;18;10000;0,25;0,1;25,3769;0;;;;;;;Skempton B based;0,98
+MC_B100;MC;UA;n;17;18;10000;0,25;0,1;25,3769;0;;;;;;;Skempton B based;1
+MC_B0999;MC;UA;n;17;18;10000;0,25;0,1;25,3769;0;;;;;;;Skempton B based;0,999
+MC_Bpadrao;MC;UA;n;17;18;10000;0,25;0,1;25,3769;0;;;;;;;;
+MCC_OCR1_B090;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;1,07897;25,3769;Skempton B based;0,9
+MCC_OCR1_B095;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;1,07897;25,3769;Skempton B based;0,95
+MCC_OCR1_B098;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;1,07897;25,3769;Skempton B based;0,98
+MCC_OCR1_B100;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;1,07897;25,3769;Skempton B based;1
+MCC_OCR1_B0999;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;1,07897;25,3769;Skempton B based;0,999
+MCC_OCR2_B090;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,968062;25,3769;Skempton B based;0,9
+MCC_OCR2_B095;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,968062;25,3769;Skempton B based;0,95
+MCC_OCR2_B098;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,968062;25,3769;Skempton B based;0,98
+MCC_OCR2_B100;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,968062;25,3769;Skempton B based;1
+MCC_OCR2_B0999;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,968062;25,3769;Skempton B based;0,999
+MCC_OCR4_B090;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,857159;25,3769;Skempton B based;0,9
+MCC_OCR4_B095;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,857159;25,3769;Skempton B based;0,95
+MCC_OCR4_B098;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,857159;25,3769;Skempton B based;0,98
+MCC_OCR4_B100;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,857159;25,3769;Skempton B based;1
+MCC_OCR4_B0999;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,857159;25,3769;Skempton B based;0,999
+MCC_OCR8_B090;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,746255;25,3769;Skempton B based;0,9
+MCC_OCR8_B095;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,746255;25,3769;Skempton B based;0,95
+MCC_OCR8_B098;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,746255;25,3769;Skempton B based;0,98
+MCC_OCR8_B100;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,746255;25,3769;Skempton B based;1
+MCC_OCR8_B0999;MCC;UA;n;17;18;;;;;;0,2;0,04;1;0,25;0,746255;25,3769;Skempton B based;0,999

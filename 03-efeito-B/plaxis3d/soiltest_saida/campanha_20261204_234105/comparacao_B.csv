@@ -1,0 +1,42 @@
+﻿material;modelo;OCR;B;hipotese;Su_plaxis;Su_python;erro_Su_pct;du_plaxis;du_python;erro_du_pct
+MCC_OCR1_B090;MCC;1;0.9;p'c = OCR x 100 (isotropico);29.2;29.12;0.27;61.06;61.17;-0.18
+MCC_OCR1_B095;MCC;1;0.95;p'c = OCR x 100 (isotropico);28.94;28.91;0.1;61.41;61.45;-0.06
+MCC_OCR1_B098;MCC;1;0.98;p'c = OCR x 100 (isotropico);28.8;28.8;0.0;61.6;61.6;-0.0
+MCC_OCR1_B0999;MCC;1;0.999;p'c = OCR x 100 (isotropico);28.72;28.73;-0.02;61.7;61.69;0.01
+MCC_OCR1_B100;MCC;1;1.0;p'c = OCR x 100 (isotropico);28.72;28.73;-0.01;61.7;61.7;0.01
+MCC_OCR2_B090;MCC;2;0.9;p'c = OCR x 100 (isotropico);46.79;50.37;-7.1;37.7;32.84;14.79
+MCC_OCR2_B090;MCC;2;0.9;p'c pela elipse com K0nc;46.79;49.23;-4.96;37.7;34.35;9.73
+MCC_OCR2_B095;MCC;2;0.95;p'c = OCR x 100 (isotropico);46.59;50.21;-7.2;37.97;33.06;14.85
+MCC_OCR2_B095;MCC;2;0.95;p'c pela elipse com K0nc;46.59;49.05;-5.01;37.97;34.6;9.74
+MCC_OCR2_B098;MCC;2;0.98;p'c = OCR x 100 (isotropico);46.48;50.07;-7.17;38.12;33.24;14.68
+MCC_OCR2_B098;MCC;2;0.98;p'c pela elipse com K0nc;46.48;48.94;-5.03;38.12;34.75;9.71
+MCC_OCR2_B0999;MCC;2;0.999;p'c = OCR x 100 (isotropico);46.42;50.04;-7.23;38.2;33.32;14.64
+MCC_OCR2_B0999;MCC;2;0.999;p'c pela elipse com K0nc;46.42;48.86;-5.0;38.2;34.85;9.62
+MCC_OCR2_B100;MCC;2;1.0;p'c = OCR x 100 (isotropico);46.42;50.04;-7.24;38.2;33.36;14.52
+MCC_OCR2_B100;MCC;2;1.0;p'c pela elipse com K0nc;46.42;48.86;-5.0;38.2;34.85;9.61
+MCC_OCR4_B090;MCC;4;0.9;p'c = OCR x 100 (isotropico);83.37;89.79;-7.15;30.26;26.2;15.46
+MCC_OCR4_B090;MCC;4;0.9;p'c pela elipse com K0nc;83.37;87.76;-5.0;30.26;27.76;9.0
+MCC_OCR4_B095;MCC;4;0.95;p'c = OCR x 100 (isotropico);83.08;89.5;-7.17;28.2;23.64;19.31
+MCC_OCR4_B095;MCC;4;0.95;p'c pela elipse com K0nc;83.08;87.48;-5.03;28.2;25.3;11.46
+MCC_OCR4_B098;MCC;4;0.98;p'c = OCR x 100 (isotropico);82.92;89.41;-7.26;27.43;22.12;24.02
+MCC_OCR4_B098;MCC;4;0.98;p'c pela elipse com K0nc;82.92;87.32;-5.04;27.43;23.92;14.68
+MCC_OCR4_B0999;MCC;4;0.999;p'c = OCR x 100 (isotropico);82.84;89.3;-7.24;26.83;21.23;26.41
+MCC_OCR4_B0999;MCC;4;0.999;p'c pela elipse com K0nc;82.84;87.25;-5.06;26.83;23.04;16.44
+MCC_OCR4_B100;MCC;4;1.0;p'c = OCR x 100 (isotropico);82.84;89.31;-7.25;26.83;21.17;26.73
+MCC_OCR4_B100;MCC;4;1.0;p'c pela elipse com K0nc;82.84;87.26;-5.07;26.83;22.98;16.78
+MCC_OCR8_B090;MCC;8;0.9;p'c = OCR x 100 (isotropico);144.48;154.49;-6.48;-20.99;-20.73;1.24
+MCC_OCR8_B090;MCC;8;0.9;p'c pela elipse com K0nc;144.48;151.08;-4.37;-20.99;-18.37;14.27
+MCC_OCR8_B095;MCC;8;0.95;p'c = OCR x 100 (isotropico);144.3;154.98;-6.89;-24.48;-29.01;-15.62
+MCC_OCR8_B095;MCC;8;0.95;p'c pela elipse com K0nc;144.3;151.47;-4.73;-24.48;-26.27;-6.82
+MCC_OCR8_B098;MCC;8;0.98;p'c = OCR x 100 (isotropico);144.19;155.24;-7.12;-25.84;-33.93;-23.86
+MCC_OCR8_B098;MCC;8;0.98;p'c pela elipse com K0nc;144.19;151.73;-4.97;-25.84;-30.97;-16.57
+MCC_OCR8_B0999;MCC;8;0.999;p'c = OCR x 100 (isotropico);144.13;155.49;-7.3;-27.25;-37.09;-26.52
+MCC_OCR8_B0999;MCC;8;0.999;p'c pela elipse com K0nc;144.13;151.94;-5.14;-27.25;-33.97;-19.76
+MCC_OCR8_B100;MCC;8;1.0;p'c = OCR x 100 (isotropico);144.13;155.47;-7.29;-27.25;-37.22;-26.78
+MCC_OCR8_B100;MCC;8;1.0;p'c pela elipse com K0nc;144.13;151.92;-5.12;-27.25;-34.09;-20.05
+MC_B090;MC;1;0.9;-;51.83;51.76;0.13;31.1;31.06;0.14
+MC_B095;MC;1;0.95;-;50.95;50.85;0.2;32.27;32.21;0.2
+MC_B098;MC;1;0.98;-;50.44;50.38;0.13;32.96;32.91;0.13
+MC_B0999;MC;1;0.999;-;50.16;50.03;0.26;33.33;33.32;0.03
+MC_B100;MC;1;1.0;-;50.16;50.04;0.24;33.33;33.36;-0.09
+MC_Bpadrao;MC;1;0.9833;-;50.39;50.29;0.19;33.03;32.97;0.19

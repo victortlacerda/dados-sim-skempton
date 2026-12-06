@@ -1,0 +1,1021 @@
+Campanha SoilTest: 26 linha(s) em C:\Users\User\artigos-dados\dados-sim-skempton\03-efeito-B\plaxis3d\campanha_B.csv
+
+Material MC_B090 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {9DC877A3-BB6E-4E38-9E00-26CA0AD1D2A4}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_B090'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.25 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 25.3769 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.9 -> 'OK'
+
+Material MC_B095 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {F4E5044C-E5FA-40C9-966B-078B869A0159}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_B095'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.25 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 25.3769 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.95 -> 'OK'
+
+Material MC_B098 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {BA01DDC8-CDF8-4DA6-8B7C-D68AD95E07FC}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_B098'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.25 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 25.3769 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.98 -> 'OK'
+
+Material MC_B100 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {CE357C02-A729-4CE2-BD55-68C533AFC29D}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_B100'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.25 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 25.3769 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 1.0 -> 'OK'
+
+Material MC_B0999 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {B35C3A10-4994-4529-8CAE-ECBECC08157B}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_B0999'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.25 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 25.3769 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.999 -> 'OK'
+
+Material MC_Bpadrao criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {A5BACA6E-521A-4BB0-83BD-0F2C6AF2E525}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_Bpadrao'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.25 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 25.3769 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material MCC_OCR1_B090 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {61856B30-58B7-4BCD-BCAA-1D54213C6F80}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR1_B090'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 1.07897 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.9 -> 'OK'
+
+Material MCC_OCR1_B095 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {A297ADAB-BCFE-4AFC-A99E-B05C84560981}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR1_B095'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 1.07897 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.95 -> 'OK'
+
+Material MCC_OCR1_B098 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {116DD364-B758-46FD-85CA-8575192AE3C2}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR1_B098'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 1.07897 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.98 -> 'OK'
+
+Material MCC_OCR1_B100 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {BA7E6B9F-D72C-4784-81F1-02952792AE3B}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR1_B100'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 1.07897 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 1.0 -> 'OK'
+
+Material MCC_OCR1_B0999 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {DE6628BE-C7B2-42FA-864A-41FC324C8285}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR1_B0999'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 1.07897 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.999 -> 'OK'
+
+Material MCC_OCR2_B090 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {B47BE116-5C28-4740-9CD6-23A7EA590911}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR2_B090'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.968062 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.9 -> 'OK'
+
+Material MCC_OCR2_B095 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {21751EE0-9B81-4325-88FD-B361DF7ABD9A}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR2_B095'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.968062 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.95 -> 'OK'
+
+Material MCC_OCR2_B098 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {667F74B3-CC1D-4A87-8CEA-7E5293790990}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR2_B098'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.968062 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.98 -> 'OK'
+
+Material MCC_OCR2_B100 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {C8D94698-3315-4468-9582-3FCFAD448EE0}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR2_B100'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.968062 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 1.0 -> 'OK'
+
+Material MCC_OCR2_B0999 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {D1D96708-5F39-4F0D-B6F7-6B305152AE3F}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR2_B0999'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.968062 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.999 -> 'OK'
+
+Material MCC_OCR4_B090 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {306F503F-21F9-4ECF-B4EF-9CC1F1422CCA}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR4_B090'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.857159 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.9 -> 'OK'
+
+Material MCC_OCR4_B095 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {C7ABA7CC-4482-4C9A-80E8-9425A99CDC89}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR4_B095'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.857159 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.95 -> 'OK'
+
+Material MCC_OCR4_B098 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {D1791013-1AE1-4A72-BE9B-9971916A92D8}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR4_B098'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.857159 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.98 -> 'OK'
+
+Material MCC_OCR4_B100 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {D5145BD3-A4E1-4C33-AE44-4A1974048BE7}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR4_B100'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.857159 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 1.0 -> 'OK'
+
+Material MCC_OCR4_B0999 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {8A329B13-FAF2-421C-A50E-7A3BA0E7FBB9}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR4_B0999'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.857159 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.999 -> 'OK'
+
+Material MCC_OCR8_B090 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {221B3F06-262D-4159-B966-E4E0136F7227}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR8_B090'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.746255 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.9 -> 'OK'
+
+Material MCC_OCR8_B095 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {FCAB56FF-897F-4019-BF06-672BA8CF67C3}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR8_B095'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.746255 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.95 -> 'OK'
+
+Material MCC_OCR8_B098 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {990F386F-9690-4A8B-B1A4-43C6154299EA}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR8_B098'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.746255 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.98 -> 'OK'
+
+Material MCC_OCR8_B100 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {46CD8372-2D8F-4732-A3C0-0165C5215D22}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR8_B100'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.746255 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 1.0 -> 'OK'
+
+Material MCC_OCR8_B0999 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {9BDAFD52-BE93-4F32-88D3-C11948CAF496}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_OCR8_B0999'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.2 -> 'OK'
+[OK ] kappa (kappa) = 0.04 -> 'OK'
+[OK ] M (M) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.25 -> 'OK'
+[OK ] eInit (eInit) = 0.746255 -> 'OK'
+[OK ] PhiInter (PhiInter) = 25.3769 -> 'OK'
+[OK ] gammaUnsat = 17.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[OK ] UndrainedNuDefinitionMethod = Skempton B based -> 'OK'
+[OK ] SkemptonB = 0.999 -> 'OK'
+
+======================================================================
+MC_B090 (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.25, cRef = 0.1, phi = 25.3769, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 1: MC_B090 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 103.666 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MC_B095 (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.25, cRef = 0.1, phi = 25.3769, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 2: MC_B095 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 101.909 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MC_B098 (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.25, cRef = 0.1, phi = 25.3769, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 3: MC_B098 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 100.883 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MC_B100 (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.25, cRef = 0.1, phi = 25.3769, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 4: MC_B100 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 100.322 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MC_B0999 (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.25, cRef = 0.1, phi = 25.3769, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 5: MC_B0999 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 100.322 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MC_Bpadrao (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.25, cRef = 0.1, phi = 25.3769, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 6: MC_Bpadrao - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 100.772 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MCC_OCR1_B090 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 1.07897, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 7: MCC_OCR1_B090 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 58.395 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 57.435 kPa
+SoilTest fechado.
+
+======================================================================
+MCC_OCR1_B095 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 1.07897, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 8: MCC_OCR1_B095 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 57.883 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 57.435 kPa
+SoilTest fechado.
+
+======================================================================
+MCC_OCR1_B098 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 1.07897, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 9: MCC_OCR1_B098 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 57.599 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 57.435 kPa
+SoilTest fechado.
+
+======================================================================
+MCC_OCR1_B100 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 1.07897, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 10: MCC_OCR1_B100 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 57.448 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 57.435 kPa
+SoilTest fechado.
+
+======================================================================
+MCC_OCR1_B0999 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 1.07897, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 11: MCC_OCR1_B0999 - Triaxial (CU | 100 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 57.448 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 57.435 kPa
+SoilTest fechado.
+
+======================================================================
+MCC_OCR2_B090 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.968062, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 12: MCC_OCR2_B090 - Triaxial (CU | 100 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 200.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 93.585 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR2_B095 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.968062, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 13: MCC_OCR2_B095 - Triaxial (CU | 100 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 200.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 93.182 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR2_B098 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.968062, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 14: MCC_OCR2_B098 - Triaxial (CU | 100 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 200.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 92.955 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR2_B100 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.968062, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 15: MCC_OCR2_B100 - Triaxial (CU | 100 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 200.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 92.834 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR2_B0999 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.968062, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 16: MCC_OCR2_B0999 - Triaxial (CU | 100 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 200.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 92.834 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR4_B090 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.857159, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 17: MCC_OCR4_B090 - Triaxial (CU | 100 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 400.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 166.749 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR4_B095 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.857159, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 18: MCC_OCR4_B095 - Triaxial (CU | 100 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 400.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 166.164 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR4_B098 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.857159, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 19: MCC_OCR4_B098 - Triaxial (CU | 100 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 400.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 165.842 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR4_B100 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.857159, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 20: MCC_OCR4_B100 - Triaxial (CU | 100 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 400.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 165.671 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR4_B0999 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.857159, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 21: MCC_OCR4_B0999 - Triaxial (CU | 100 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 400.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 165.671 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR8_B090 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.746255, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 22: MCC_OCR8_B090 - Triaxial (CU | 100 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 800.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 288.960 kPa; dilatacao volumetrica maxima = 0.035 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR8_B095 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.746255, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 23: MCC_OCR8_B095 - Triaxial (CU | 100 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 800.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 288.606 kPa; dilatacao volumetrica maxima = 0.015 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR8_B098 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.746255, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 24: MCC_OCR8_B098 - Triaxial (CU | 100 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 800.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 288.390 kPa; dilatacao volumetrica maxima = 0.005 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR8_B100 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.746255, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 25: MCC_OCR8_B100 - Triaxial (CU | 100 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 800.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 288.268 kPa; dilatacao volumetrica maxima = 0.001 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+MCC_OCR8_B0999 (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   lambda = 0.2, kappa = 0.04, M = 1, nuur = 0.25, eInit = 0.746255, PhiInter = 25.3769
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 26: MCC_OCR8_B0999 - Triaxial (CU | 100 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_100kPa --
+[OK ] Triaxial CU_100kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=100.0, MaximumStrain=15.0, Steps=500
+   Tensoes iniciais efetivas: sigma_y = 100.00 kPa, sigma_x = 100.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 800.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_100kPa -> 'OK'
+   q_max simulado = 288.268 kPa; dilatacao volumetrica maxima = 0.001 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+Campanha: 26 linha(s), 26 curva(s) com resultado, 0 linha(s) nao executada(s).
+Relatorio: C:\Users\User\artigos-dados\dados-sim-skempton\03-efeito-B\plaxis3d\soiltest_saida\campanha_20261204_234105\relatorio.html
+Resumo CSV: C:\Users\User\artigos-dados\dados-sim-skempton\03-efeito-B\plaxis3d\soiltest_saida\campanha_20261204_234105\campanha_resumo.csv
+Saida: C:\Users\User\artigos-dados\dados-sim-skempton\03-efeito-B\plaxis3d\soiltest_saida\campanha_20261204_234105

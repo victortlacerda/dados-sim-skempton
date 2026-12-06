@@ -1,0 +1,27 @@
+﻿linha;material;modelo;drenagem;ensaio;configuracao;curva;grandeza;simulado;teorico;extra;obs
+1;MC_B090;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);103,6664;;;B = 0.9
+2;MC_B095;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);101,9092;;;B = 0.95
+3;MC_B098;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);100,8833;;;B = 0.98
+4;MC_B100;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);100,3222;;;B = 1.0
+5;MC_B0999;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);100,3222;;;B = 0.999
+6;MC_Bpadrao;Mohr-Coulomb;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);100,7724;;;nu_u padrao do PLAXIS
+7;MCC_OCR1_B090;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);58,3949;57,4349;;B = 0.9
+8;MCC_OCR1_B095;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);57,8830;57,4349;;B = 0.95
+9;MCC_OCR1_B098;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);57,5987;57,4349;;B = 0.98
+10;MCC_OCR1_B100;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);57,4475;57,4349;;B = 1.0
+11;MCC_OCR1_B0999;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa;CU_100kPa;q máx (kPa);57,4475;57,4349;;B = 0.999
+12;MCC_OCR2_B090;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);93,5852;;;B = 0.9
+13;MCC_OCR2_B095;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);93,1817;;;B = 0.95
+14;MCC_OCR2_B098;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);92,9552;;;B = 0.98
+15;MCC_OCR2_B100;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);92,8341;;;B = 1.0
+16;MCC_OCR2_B0999;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 2;CU_100kPa;q máx (kPa);92,8341;;;B = 0.999
+17;MCC_OCR4_B090;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);166,7490;;;B = 0.9
+18;MCC_OCR4_B095;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);166,1645;;;B = 0.95
+19;MCC_OCR4_B098;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);165,8423;;;B = 0.98
+20;MCC_OCR4_B100;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);165,6711;;;B = 1.0
+21;MCC_OCR4_B0999;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 4;CU_100kPa;q máx (kPa);165,6711;;;B = 0.999
+22;MCC_OCR8_B090;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);288,9602;;;B = 0.9
+23;MCC_OCR8_B095;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);288,6060;;;B = 0.95
+24;MCC_OCR8_B098;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);288,3899;;;B = 0.98
+25;MCC_OCR8_B100;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);288,2676;;;B = 1.0
+26;MCC_OCR8_B0999;Modified Cam-Clay;UA;Triaxial;CU | 100 kPa | OCR 8;CU_100kPa;q máx (kPa);288,2676;;;B = 0.999
